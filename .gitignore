@@ -1,0 +1,14 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Node
+node_modules/
+dist/
+.parcel-cache
+
+# miscellaneous
+__stuff/
+info.txt
